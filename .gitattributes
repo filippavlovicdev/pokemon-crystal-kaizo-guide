@@ -1,0 +1,47 @@
+# ==================================================================================================
+# 1. Image Files
+# ==================================================================================================
+
+*.png binary
+# "*.png"       = spricht alle Dateien an, die auf ".png" enden
+# "binary"      = sagt Git: Diese Dateien sind Binärdateien, also keine normalen Textdateien
+# Grund: PNG-Dateien sind Bilder. Git soll darin keine Zeilenenden wie LF/CRLF verändern,
+#        weil das Bilddateien beschädigen oder unnötige Warnungen erzeugen könnte
+
+*.webp binary
+# "*.webp"      = spricht alle Dateien an, die auf ".webp" enden
+# "binary"      = behandelt WebP-Bilder ebenfalls als Binärdateien
+# Grund: Deine Struktur-/Screenshot-Dateien können WebP-Dateien enthalten
+
+*.jpg binary
+# "*.jpg"       = spricht alle JPG-Bilddateien an
+# "binary"      = verhindert Textbehandlung durch Git
+
+*.jpeg binary
+# "*.jpeg"      = spricht alle JPEG-Bilddateien an
+# "binary"      = verhindert Textbehandlung durch Git
+
+*.gif binary
+# "*.gif"       = spricht alle GIF-Dateien an
+# "binary"      = verhindert Textbehandlung durch Git
+
+
+
+
+# ==================================================================================================
+# 2. SQLite Database Files
+# ==================================================================================================
+
+*.db binary
+# "*.db"        = spricht alle Dateien an, die auf ".db" enden
+# "binary"      = sagt Git: Diese Dateien sind keine normalen Textdateien
+# Grund: Deine SQLite-Datenbank "pokemon_project.db" ist eine Datenbankdatei.
+#        Git soll sie nicht wie Text behandeln oder Zeilenenden verändern
+
+*.sqlite binary
+# "*.sqlite"    = spricht mögliche SQLite-Datenbankdateien mit der Endung ".sqlite" an
+# "binary"      = behandelt sie als Binärdateien
+
+*.sqlite3 binary
+# "*.sqlite3"   = spricht mögliche SQLite-Datenbankdateien mit der Endung ".sqlite3" an
+# "binary"      = behandelt sie als Binärdateien

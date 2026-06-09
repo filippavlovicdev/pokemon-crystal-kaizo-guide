@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<!--  = "Sagt dem Browser: Das ist ein modernes HTML5-Dokument." -->
+
+<html lang="en">
+<!-- = "Starte ein HTML-Dokument und lege die Sprache des Inhalts auf Englisch fest." -->
+
+
+
+
+<head>
+    <!-- "head"         = erstellt einen Bereich für Hintergrundinformationen/Einstellungen, die nicht direkt auf der Seite sichtbar sind -->
+
+    <meta charset="UTF-8">
+    <!-- "meta"         = erstellt ein Element, dass eine konkrete Zusatzinfo angibt                                -->
+    <!-- "charset"      = Zeichensprache, die die Datei benutzt                                                     -->
+    <!-- "UTF-8"        = modernes Standardformat für Text                                                          --> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- "name"         = Attribut, dass Art der Meta-Information auswählt                                          -->
+    <!-- "viewport"     = bezieht sich auf Darstellung von Geräten wie Handy/Tablet                                 -->
+    <!-- "content"      = bezieht sich darauf, wie es im Browser eingestellt wird                                   -->
+    <!-- "width..."     = Website soll die Seitenbreite an der Gerätebreite orientieren, mit anfänglicher normaler Zoomstufe (1.0) -->  
+
+    <title>Pokémon Crystal Kaizo Guide</title>
+    <!-- "title"        = legt den Titel der Website fest, also welcher Name im Browser-Tab angezeigt wird          -->
+    <!-- "/title"       = markiert das Ende des Titels -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- "link"         = verknüpft die HTML-Datei mit einer externen Datei                                         -->
+    <!-- "rel"          = bestimmt in welcher Beziehung die verlinkte Datei zur HTML-Seite steht                    -->
+    <!-- "stylesheet"   = sagt dem Browser, dass die verlinkte Datei für das Design/Aussehen der Seite gedacht ist  -->
+    <!-- "href"         = sagt dem Browser, wo die Verbindung der Datei hingehen soll                               -->
+    <!-- "style.css"    = die konkrete CSS-Ziel-Datei wo die Verbindung hingeht                                     -->
+
+</head>
+    <!-- "/head"        = markiert das Ende des Head-Bereichs                                                       -->
+
+
+
+
+<body>
+    <!-- "body"             = erstellt einen Bereich für den sichtbaren Inhalt der Website                          -->
+
+    <header class="site-header">
+        <!-- "header"       = beschreibt den Kopfbereich der Seite (z. B. Logo, Einleitung etc.)                    -->
+        <!-- "class"        = gibt einem HTML-Element einen Namen/Klasse, zum Ansprechen später mit CSS + JS        -->
+        <!-- "site-header"  = freiwählbarer Klassenname                                                             -->
+
+        <h1 class="site-title">
+        <!-- "h1"           = erstellt die wichtigste sichtbare Hauptüberschrift der Website                        -->
+        
+            <img class="pokemon-logo" src="Assets/Sprites/Sonstiges/pokemon-logo.png" alt="Pokémon">
+            <!-- "img"      = bindet ein Bild-Element in die Webseite ein                                           -->
+            <!-- "src"      = gibt den Quellpfad zur Bilddatei an                                                   -->
+            <!-- "alt"      = beschreibt das Bild, falls es nicht geladen wird oder von Screenreadern gelesen wird  -->
+            
+            <span>Crystal Kaizo Guide</span>
+            <!-- "span"     = markiert einen kleinen Textbereich, der später gezielt mit CSS gestylt werden kann    -->
+        
+        </h1>
+        <!-- "/h1"          = markiert das Ende des Hauptüberschrift-Bereichs                                       -->
+         
+    </header>
+        <!-- "/header"      = markiert das Ende des Kopfbereichs                                                    -->   
+       
+
+    
+    <div class="sidebar-rail">
+    <!-- Bildung eines Containers für die Erstellung des Menü-Buttons der Navigationsleiste                         -->
+    <!-- "class"            = gibt dem Button einen Klassennamen für Styling/Struktur mit CSS                       -->
+        
+        <button class="sidebar-toggle" id="sidebar-toggle">
+        <!-- "button"       = erstellt einen klickbaren Button                                                      -->
+        <!-- "id"           = gibt dem Button eine eindeutige Kennung für JavaScript                                -->
+            
+            <img src="Assets/Sprites/Sonstiges/pokeball.png" alt="Open navigation">
+        
+        </button>
+        <!-- "/button"      = schließt den Button-Bereich wieder                                                    -->
+    
+    </div>                                             
+    
+
+    <aside class="side-nav" id="side-nav">
+        <!-- "aside"                        = erstellt einen ergänzenden Nebenbereich, hier: die Seitennavigation   -->
+        
+        <div class="side-nav-header">
+        <!-- Bildung eines Containers, für die Überschrift der Navigation                                           -->
+            <h2>Guide Navigation</h2>
+            <!-- "h2"                       = erstellt eine untergeordnete Überschrift (z. B. Bereichsüberschrift)  -->
+
+        </div>
+        <!-- "/div"                         = markiert das Ende des Hauptinhaltes                                   -->
+
+        
+        <div class="side-nav-search">
+        <!-- "side-nav-search"              = Bereich für das Suchfeld innerhalb der Sidebar                        -->
+
+            <input 
+                type="text" 
+                id="side-nav-search-input" 
+                class="side-nav-search-input" 
+                placeholder="Search..."
+                autocomplete="off"
+            >
+            <!-- "side-nav-search-input"    = Eingabefeld für die Sidebar-Suche                                     -->
+
+        <div id="side-nav-search-suggestions" class="side-nav-search-suggestions">
+        <!-- "side-nav-search-suggestions"  = Vorschlagsfenster für Suchtreffer                                     -->
+        </div>
+
+        </div>
+        </div>
+
+       <nav class="side-nav-links">
+       <!-- "side-nav-links"                = Navigationsbereich innerhalb der Seitenleiste                         -->
+
+        <a href="#intro">Introduction</a>
+        <!-- "a"                            = Link zu einem Abschnitt auf derselben Seite                           -->
+        <!-- "href='#intro'"                = springt später zum Intro-Bereich                                      -->
+
+        <details class="nav-group">
+        <!-- "details"                      = aufklappbarer Bereich innerhalb der Navigation                        -->
+        <!-- "nav-group"                    = Klasse für eine aufklappbare Navigationsgruppe                        -->
+
+        <summary>Pokédex</summary>
+        <!-- "summary"                      = sichtbare Überschrift des aufklappbaren Bereichs                      -->
+
+        <div class="nav-sub-links" id="pokemon-nav-links">
+        <!-- "nav-sub-links"                = Container für die Unterlinks der Pokémon-Navigation                   -->
+        <!-- "pokemon-nav-links"            = ID, damit JavaScript diesen Container gezielt befüllen kann           -->
+        <!-- JS erzeugt hier später für jedes Pokémon einen eigenen Link                                            -->
+        </div>
+
+        </details>
+        <!-- "/details"                     = beendet die Pokémon-Aufklappgruppe                                    -->
+
+        <details class="nav-group">
+        <!-- "details"                      = zweiter aufklappbarer Bereich innerhalb der Navigation                -->
+
+        <summary>Story</summary>
+        <!-- "summary"                      = sichtbare Überschrift für die Trainer-Navigation                      -->
+
+        <div class="nav-sub-links" id="trainer-location-nav-links">
+        <!-- "nav-sub-links"                = Container für die Unterlinks der Trainer-Locations                    -->
+        <!-- "trainer-location-nav-links"   = ID, damit JavaScript diesen Container gezielt befüllen kann           -->
+        <!-- JS erzeugt hier später chronologisch sortierte Location-Links anhand der Trainerdaten                  -->
+        </div>
+
+        </details>
+        <!-- "/details"                     = beendet die Trainer-Aufklappgruppe                                    -->
+
+        <a href="#other-changes">Other Changes</a>
+        <!-- "href='#other-changes'"        = springt zur Other-Changes-Section                                     -->
+
+        </nav>
+        <!-- "/nav"                         = beendet den Navigationsbereich der Seitenleiste                       -->
+    
+    </aside>
+    <!-- "/aside"                           = schließt den Nebenbereich (hier: die Seitennavigation)                -->
+    
+    
+    <main class="page-content">
+        <!-- "main"                 = markiert den zentralen Inhalt der Seite                                       -->
+
+
+        <section id="intro" class="intro-section">
+        <!-- "section"              = einzelner Teilbereich innerhalb des Hauptbereichs                             -->
+        <!-- "intro"                = Sprungziel für den Introduction-Bereich                                       -->
+        <!-- "intro-section"        = Klasse für Styling/Struktur des Introduction-Bereichs                         -->
+
+            <h2 class="section-title">Introduction</h2>
+            <!-- "h2"               = Überschrift zweiter Ordnung für einen größeren Seitenabschnitt                -->
+            <!-- "section-title"    = gemeinsame Klasse für Section-Überschriften                                   -->
+            
+            <p>
+            <!-- "p"                = konkreter Text innerhalb dieses Teilbereichs                                  -->
+                This is an unofficial guide for the original version of Pokémon Crystal Kaizo.                                                                                              </p>
+            <p> It contains information on all Pokémon, as well as all relevant trainers. Most of the information is based on my own research, along with data collected from other sheets. </p>
+                                                                         
+
+            </p>
+            <!-- "/p"               = markiert das Ende des Textabschnitts                                          -->
+            
+            <div class="section-divider"></div>
+            <!-- "section-divider"  = eigene Trennlinie zwischen größeren Website-Bereichen                         -->
+        
+        </section>
+        <!-- "/section"             = markiert das Ende des Teilbereichs                                            -->
+
+        
+        
+<section id="pokemon" class="pokemon-section">
+       
+        <h2 class="section-title">Pokédex</h2>
+        <!-- "section-title"    = einheitliche Überschrift für größere Inhaltsbereiche der Website                  -->
+
+        <div class="section-intro">
+        <!-- "section-intro"    = kurzer Erklärungstext unter einer Section-Überschrift                             -->
+
+            
+            <p>
+                This Pokédex contains all relevant information about the 
+                <span class="info-highlight">251 Pokémon</span> available in Pokémon Crystal Kaizo.
+            </p>
+
+            <p>
+                <span class="info-highlight">Stat changes</span> are color-coded directly in each Pokémon's stat table.
+            </p>
+
+            <p>
+                <span class="info-highlight">Fishing encounters</span> have been left out due to the disproportionate amount of work that would have been required to document them accurately.
+            </p>
+            
+        
+        </div>
+        <!-- "/div"             = beendet den kurzen Erklärungstext der Pokédex-Section                             -->
+
+
+        
+ <div id="pokemon-container">
+        <!-- "div"              = leerer Andockpunkt, der später per JS mit API-Daten gefüllt werden kann           -->
+        <!-- "id"               = Attribut, dass einen einmaligen Namen an ein HTML-Element verteilt                -->
+
+    <article class="pokemon-card">
+    <!-- "article"              = erstellt einen eigenständigen Inhaltsblock für ein einzelnes Pokémon              -->
+    <!-- "pokemon-card"         = Klasse für die komplette Pokémon-Karte                                            -->
+
+    <header class="pokemon-card-header">
+    <!-- "pokemon-card-header"  = Kopfbereich der einzelnen Pokémon-Karte mit Nummer und Namen                      -->
+
+    <span class="pokemon-number"></span>
+    <!-- "pokemon-number"       = leerer Textbereich für die Pokédex-Nummer                                         -->
+    <!-- Die Nummer wird später von JavaScript aus den API-Daten eingefügt                                          -->
+
+    <h2 class="pokemon-name"></h2>
+    <!-- "pokemon-name"         = leerer Überschriftenbereich für den Pokémon-Namen                                 -->
+    <!-- Der Name wird später von JavaScript aus den API-Daten eingefügt                                            -->
+
+    </header>
+    <!-- "/header"              = beendet den Kopfbereich der Pokémon-Karte                                         -->
+    <!-- "/header"              = beendet den Kopfbereich der Pokémon-Karte                                         -->
+
+
+<div class="pokemon-card-main">
+<!-- "pokemon-card-main"        = oberer Hauptbereich der Karte mit Sprite, Stats und Level-Up-Moves                -->
+
+    <section class="pokemon-identity">
+    <!-- "pokemon-identity"     = Bereich für Sprite und Typen des Pokémon                                          -->
+
+    <img class="pokemon-sprite" src="" alt="">
+    <!-- "pokemon-sprite"       = Bildbereich für das Pokémon-Sprite                                                -->
+    <!-- "src" = bleibt erstmal leer und wird später von JavaScript mit dem Sprite-Pfad gefüllt                     -->
+    <!-- "alt" = bleibt erstmal leer und wird später von JavaScript mit dem Pokémon-Namen gefüllt                   -->
+
+    <div class="pokemon-types">
+        <!-- "pokemon-types"    = Container für einen oder zwei Pokémon-Typen                                       -->
+        <!-- Dieser Bereich wird später von JavaScript mit den Typen aus der API gefüllt                            -->
+    </div>
+
+    </section>
+    <!-- "/section"             = beendet den Identity-Bereich                                                      -->
+
+
+    <section class="pokemon-stats">
+    <!-- "pokemon-stats"        = Bereich für die Basiswerte des Pokémon                                            -->
+
+    <div class="stat-row" data-stat="hp">
+        <!-- "stat-row"         = einzelne Zeile für einen Basiswert                                                -->
+        <!-- "data-stat"        = eigener Marker, damit JavaScript weiß, welcher Stat hier eingefügt wird           -->
+
+        <span class="stat-label">HP</span>
+        <!-- "stat-label"       = Textbereich für den Namen des Basiswerts                                          -->
+
+        <span class="stat-value"></span>
+        <!-- "stat-value"       = leerer Bereich für den Zahlenwert                                                 -->
+
+        <div class="stat-bar">
+        <!-- "stat-bar"         = äußerer Balkenbereich für den Basiswert                                           -->
+
+        <div class="stat-bar-fill"></div>
+        <!-- "stat-bar-fill"    = farbige Füllung der Stat-Bar                                                      -->
+        </div>
+        </div>
+
+    <div class="stat-row" data-stat="attack">
+        <span class="stat-label">Attack</span>
+        <span class="stat-value"></span>
+
+        <div class="stat-bar">
+            <div class="stat-bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="stat-row" data-stat="defense">
+        <span class="stat-label">Defense</span>
+        <span class="stat-value"></span>
+
+        <div class="stat-bar">
+            <div class="stat-bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="stat-row" data-stat="special_attack">
+        <span class="stat-label">Sp. Atk</span>
+        <span class="stat-value"></span>
+
+        <div class="stat-bar">
+            <div class="stat-bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="stat-row" data-stat="special_defense">
+        <span class="stat-label">Sp. Def</span>
+        <span class="stat-value"></span>
+
+        <div class="stat-bar">
+            <div class="stat-bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="stat-row" data-stat="speed">
+        <span class="stat-label">Speed</span>
+        <span class="stat-value"></span>
+
+        <div class="stat-bar">
+            <div class="stat-bar-fill"></div>
+        </div>
+    </div>
+
+    <div class="stat-row stat-total" data-stat="bst">
+    <!-- "stat-total"               = spezielle Zeile für die Summe aller Basiswerte                                -->
+
+        <span class="stat-label">BST</span>
+        <!-- "BST"                  = Base Stat Total, also die Summe aller Basiswerte                              -->
+
+        <span class="stat-value"></span>
+        <!-- "stat-value"           = leerer Bereich für den Summenwert                                             -->
+    </div>
+
+    </section>
+    <!-- "/section"                 = beendet den Stats-Bereich                                                     -->
+
+
+    <section class="pokemon-details">
+    <!-- "pokemon-details"          = Bereich für zusätzliche Pokémon-Details neben den Stats                       -->
+
+    <div class="detail-row">
+        <!-- "detail-row"           = einzelne Zeile für einen Detailwert                                           -->
+
+        <span class="detail-label">Catch Rate:</span>
+        <!-- "detail-label"         = Textbereich für den Namen des Detailwerts                                     -->
+
+        <span class="detail-value" id="pokemon-catch-rate"></span>
+        <!-- "detail-value"         = leerer Textbereich für den konkreten Wert                                     -->
+        <!-- "pokemon-catch-rate"   = ID, damit JavaScript später die Fangrate einfüllen kann                       -->
+    </div>
+
+    <div class="detail-row">
+        <!-- "detail-row"           = zweite Zeile für einen weiteren Detailwert                                    -->
+
+        <span class="detail-label">Growth Rate:</span>
+        <!-- "detail-label"         = Textbereich für den Namen des Detailwerts                                     -->
+
+        <span class="detail-value" id="pokemon-growth-rate"></span>
+        <!-- "detail-value"         = leerer Textbereich für den konkreten Wert                                     -->
+        <!-- "pokemon-growth-rate"  = ID, damit JavaScript später die Wachstumsrate einfüllen kann                  -->
+    </div>
+
+    </section>
+    <!-- "/section"                 = beendet den Level-Up-Bereich                                                  -->
+</div>
+<!-- "/div"                         = beendet den oberen Hauptbereich der Pokémon-Karte                             -->
+
+
+<div class="pokemon-card-bottom">
+    <!-- "pokemon-card-bottom"      = unterer Kartenbereich für Locations und TM/HM-Liste                           -->
+
+    <section class="pokemon-locations">
+    <!-- "pokemon-locations"        = Bereich für die Fundorte eines Pokémon                                        -->
+
+    <div class="location-list">
+        <!-- "location-list"        = leerer Container für alle Fundorte dieses Pokémon                             -->
+        <!-- Dieser Bereich wird später von JavaScript mit den Location-Daten aus der API gefüllt                   -->
+        <!-- JS erzeugt dann für jeden Fundort einen eigenen Eintrag                                                -->
+    </div>
+
+    </section>
+    <!-- "/section"                 = beendet den Location-Bereich                                                  -->
+
+
+    <section class="pokemon-tmhm">
+    <!-- "pokemon-tmhm"             = Bereich für die TM/HM-Kompatibilität eines Pokémon                            -->
+
+    <div class="tmhm-grid">
+    <!-- "tmhm-grid"                = leerer Raster-Container für alle 50 TMs und 7 HMs                             -->
+    <!-- Dieser Bereich wird später von JavaScript mit den Daten aus der API gefüllt                                -->
+    <!-- JS erzeugt dann für jede TM/HM ein eigenes Feld                                                            -->
+    </div>
+
+    </section>
+    <!-- "/section"                 = beendet den TM/HM-Bereich                                                     -->
+        
+        
+      
+
+</div>
+<!-- "/div"                         = beendet pokemon-card-bottom                                                   -->
+
+</article>
+<!-- "/article"                     = beendet die statische Pokémon-Testkarte                                       -->
+
+</div>
+<!-- "/div"                         = beendet pokemon-container                                                     -->
+
+<div class="section-divider"></div>
+<!-- "section-divider"              = eigene Trennlinie zwischen Pokédex- und Story-Bereich                         -->
+
+</section>
+<!-- "/section"                     = beendet die Pokémon-Section                                                   -->
+
+
+
+
+
+
+<section id="trainers" class="trainer-section">
+<!-- "trainers"                     = Sprungziel für die Trainer-Section                                            -->
+<!-- "trainer-section"              = Bereich für alle Trainer-Karten                                               -->
+
+<h2 class="section-title">Story</h2>
+<!-- "section-title" = einheitliche Überschrift für größere Inhaltsbereiche der Website                             -->
+
+<div class="section-intro">
+    <!-- "section-intro"            = kurzer Erklärungstext unter einer Section-Überschrift                         -->
+
+    <p>
+    This section follows the main story progression and lists all relevant trainer battles in chronological order.
+    </p>
+
+    <p>
+    The movesets of trainer Pokémon are 
+    <span class="info-highlight">generated automatically</span> 
+    from each Pokémon's level-up moveset. In some cases, they may 
+    <span class="info-highlight">not be fully accurate</span>, 
+    especially when the generated moveset would appear unusually weak, such as with 
+    <span class="move-name-highlight">Smeargle</span> 
+    or 
+    <span class="move-name-highlight">Charmeleon</span>.
+    </p>
+
+</div>
+<!-- "/div"                         = beendet den kurzen Erklärungstext der Story-Section                           -->
+
+    <div id="trainer-container">
+    <!-- "trainer-container"        = leerer Container, der später per JavaScript mit Trainer-Karten gefüllt wird   -->
+    <article class="trainer-card">
+    <!-- "article"                  = eigenständiger Inhaltsblock für einen einzelnen Trainer                       -->
+    <!-- "trainer-card"             = komplette Karte eines Trainers                                                -->
+
+    <header class="trainer-card-header">
+    <!-- "trainer-card-header"      = Kopfbereich der Trainer-Karte mit Location und optionalem Floor               -->
+
+        <span class="trainer-location">Route 30</span>
+        <!-- "trainer-location"     = Bereich für den Ort, an dem der Trainer vorkommt                              -->
+
+        <span class="trainer-floor">2F</span>
+        <!-- "trainer-floor"        = optionaler Bereich für Etage/Floor                                            -->
+        <!-- Wenn später kein Floor vorhanden ist, wird dieser Bereich von JavaScript nicht erzeugt                 -->
+
+    </header>
+    <!-- "/header"                  = beendet den Kopfbereich der Trainer-Karte                                     -->
+
+
+    <div class="trainer-card-main">
+    <!-- "trainer-card-main"        = Hauptbereich der Trainer-Karte                                                -->
+    <!-- Enthält links Trainer-Informationen und rechts das Pokémon-Team -->
+
+
+        <section class="trainer-profile">
+        <!-- "trainer-profile"      = linker Bereich für Trainer-Sprite, Trainername und später Screenshot          -->
+
+            <img class="trainer-sprite" src="Assets/Sprites/Trainer/youngster.png" alt="Youngster Mikey">
+            <!-- "trainer-sprite"   = Bildbereich für den Trainer-Sprite                                            -->
+            <!-- "src"              = Pfad zur Trainer-Sprite-Datei                                                 -->
+            <!-- "alt"              = Beschreibung des Bildes, falls es nicht geladen werden kann                   -->
+
+    <div class="trainer-name-block">
+    <!-- "trainer-name-block"       = Textbereich für Trainerklasse und Trainername                                 -->
+
+        <span class="trainer-class">Youngster</span>
+        <!-- "trainer-class"        = Trainerklasse, z. B. Youngster, Bug Catcher, Gym Leader                       -->
+
+        <span class="trainer-name">Mikey</span>
+        <!-- "trainer-name"         = konkreter Name des Trainers                                                   -->
+        <!-- Falls trainer_name NULL ist, kann JavaScript später nur die Klasse anzeigen                            -->
+
+    </div>
+    <!-- "/div"                     = beendet den Trainer-Namensbereich                                             -->
+
+
+        <img class="trainer-screenshot" src="Assets/Screenshots/Trainer/test-route-30.png" alt="Trainer position on Route 30">
+        <!-- "trainer-screenshot"   = Screenshot der Trainerposition im Spiel                                       -->
+        <!-- Dieser Bereich gehört logisch zum Trainer und steht deshalb unter dem Trainer-Sprite                   -->
+
+        </section>
+        <!-- "/section"             = beendet den linken Trainer-Profilbereich                                      -->
+
+
+        <section class="trainer-team">
+        <!-- "trainer-team"         = rechter Bereich für das Pokémon-Team des Trainers                             -->
+        <!-- JavaScript erzeugt später nur die Team-Slots, die wirklich existieren                                  -->
+
+
+            <article class="trainer-team-slot">
+            <!-- "trainer-team-slot"            = einzelner Slot für ein Pokémon im gegnerischen Trainerteam        -->
+
+                <img class="trainer-pokemon-sprite" src="Assets/Sprites/Pokemon/017.png" alt="Rattata">
+                <!-- "trainer-pokemon-sprite"   = Sprite des gegnerischen Pokémon                                   -->
+
+        <div class="trainer-pokemon-header">
+        <!-- "trainer-pokemon-header"           = Bereich für Level und Pokémon-Name                                -->
+
+            <span class="trainer-pokemon-level">Lv. 4</span>
+            <!-- "trainer-pokemon-level"        = Level des gegnerischen Pokémon                                    -->
+
+            <span class="trainer-pokemon-name">Rattata</span>
+            <!-- "trainer-pokemon-name"         = Name des gegnerischen Pokémon                                     -->
+
+        </div>
+        <!-- "/div"                             = beendet den Pokémon-Kopfbereich                                   -->
+
+
+        <div class="trainer-pokemon-moves">
+        <!-- "trainer-pokemon-moves"            = Bereich für die Moves dieses gegnerischen Pokémon                 -->
+
+            <span>Tackle</span>
+            <span>Tail Whip</span>
+            <span>Quick Attack</span>
+            <span>Leer</span>
+            <!-- Einzelne Move-Zeilen des gegnerischen Pokémon                                                      -->
+
+        </div>
+        <!-- "/div"                 = beendet den Move-Bereich                                                      -->
+
+        </article>
+        <!-- "/article"             = beendet einen Team-Slot                                                       -->
+
+
+        <article class="trainer-team-slot">
+        <!-- Zweiter Beispiel-Slot, damit wir sehen können, wie mehrere Team-Pokémon nebeneinander wirken           -->
+
+            <img class="trainer-pokemon-sprite" src="Assets/Sprites/Pokemon/015.png" alt="Pidgey">
+
+                <div class="trainer-pokemon-header">
+                    <span class="trainer-pokemon-level">Lv. 5</span>
+                    <span class="trainer-pokemon-name">Pidgey</span>
+                </div>
+
+                <div class="trainer-pokemon-moves">
+                    <span>Tackle</span>
+                    <span>Sand-Attack</span>
+                    <span>Gust</span>
+                    <span></span>
+                </div>
+
+        </article>
+        <!-- "/article"             = beendet den zweiten Team-Slot                                                 -->
+
+        </section>
+        <!-- "/section"             = beendet den Team-Bereich                                                      -->
+
+    </div>
+    <!-- "/div"                     = beendet den Hauptbereich der Trainer-Karte                                    -->
+
+</article>
+<!-- "/article"                     = beendet die komplette Trainer-Karte                                           -->
+
+</div>
+<!-- "/div"                         = beendet den Trainer-Container                                                 -->
+
+<div class="section-divider"></div>
+<!-- "section-divider"              = eigene Trennlinie zwischen Story- und Other-Changes-Bereich                   -->
+
+</section>
+<!-- "/section"                     = beendet den Trainer-Bereich                                                   -->
+
+
+
+
+
+
+
+<section id="other-changes" class="other-changes-section">
+<!-- "other-changes"                    = Sprungziel für die Other-Changes-Section                                  -->
+<!-- "other-changes-section"            = Bereich für sonstige Änderungen wie Move Changes                          -->
+
+    <h2 class="section-title">Other Changes</h2>
+    <!-- "section-title"                = einheitliche Überschrift für größere Inhaltsbereiche der Website          -->
+
+    <div class="section-intro">
+    <!-- "section-intro"                = kurzer Erklärungstext unter einer Section-Überschrift                     -->
+
+        <p>This section lists additional changes in Pokémon Crystal Kaizo, such as notable move and other ingame changes.</p>
+
+    </div>
+    <!-- "/div"                         = beendet den kurzen Erklärungstext der Other-Changes-Section               -->
+
+    <div id="other-changes-container">
+    <!-- "other-changes-container"      = Container für spätere Inhalte der Other-Changes-Section                   -->
+
+<section class="change-category-block battle-move-restriction-block">
+<!-- "battle-move-restriction-block"    = kleiner Hinweisblock zu nicht verfügbaren Boosting-Moves                  -->
+
+    <h3 class="change-category-title">Battle Move Restrictions</h3>
+    <!-- "change-category-title"        = Unterüberschrift für diesen Other-Changes-Block                           -->
+
+    <p class="change-category-intro">
+    Status moves that boost a Pokémon's 
+    <span class="info-highlight">Attack or Defense</span>, 
+    such as 
+    <span class="move-name-highlight">Swords Dance</span>, 
+    <span class="move-name-highlight">Growth</span>, 
+    <span class="move-name-highlight">Acid Armor</span> 
+    and similar moves, are usually 
+    <span class="info-highlight">not available to the player during regular gameplay</span> 
+    without cheats, unless 
+    <span class="info-highlight">Smeargle</span> 
+    is used.
+    </p>
+
+    <p class="change-category-intro">
+    <span class="tm-highlight">TM03</span> <span class="move-name-highlight">Curse</span> has been removed from the game, and 
+    <span class="tm-highlight">TM09</span> <span class="move-name-highlight">Psych Up</span> is also 
+    <span class="info-highlight">unobtainable</span>. 
+    <span class="move-name-highlight">Psych Up</span> can only be obtained through 
+    <span class="info-highlight">Psyduck at Lv. 31</span> instead.
+    </p>
+
+    <p class="change-category-intro">
+    <span class="move-name-highlight">Baton Pass</span> has been 
+    <span class="info-highlight">removed entirely</span> and is not available without cheats.
+    </p>
+
+</section>
+<!-- "/section"                         = beendet den Battle-Move-Restrictions-Block                                         -->
+
+
+
+
+
+
+
+<section class="change-category-block odd-egg-block">
+<!-- "odd-egg-block"                    = eigener Block für die Odd-Egg-Änderungen innerhalb von Other Changes      -->
+
+    <h3 class="change-category-title">Odd Egg</h3>
+    <!-- "change-category-title"        = Unterüberschrift für diesen Other-Changes-Block                           -->
+
+    <p class="change-category-intro">
+    In Crystal Kaizo, the <span class="info-highlight">Odd Egg</span> received on 
+    <span class="info-highlight">Route 34</span> has been buffed and is one of the few real benefits the player gets in the game.
+    </p>
+
+    <p class="change-category-intro">
+    It can hatch into one of the Pokémon listed below, each with a 
+    <span class="info-highlight">special moveset</span>.
+    </p>
+
+    <p class="change-category-intro">
+    <span class="info-highlight">Tyrogue</span> appears twice in the Odd Egg pool, giving it the highest hatch chance at 
+    <span class="info-highlight">2 out of 14</span>.
+    </p>
+    
+
+    <div id="odd-egg-container" class="odd-egg-container">
+    <!-- "odd-egg-container"            = leerer Container, der später per JS mit Odd-Egg-Pokémon gefüllt wird      -->
+    </div>
+
+</section>
+<!-- "/section"                         = beendet den Odd-Egg-Changes-Block                                         -->
+    
+
+<section class="change-category-block">
+    <!-- "change-category-block"        = eigener Block für eine Änderungskategorie innerhalb von Other Changes     -->
+
+        <h3 class="change-category-title">Move Changes</h3>
+        <!-- "change-category-title"    = Überschrift für die konkrete Änderungskategorie                           -->
+
+        <table class="move-changes-table">
+        <!-- "table"                    = erstellt eine Tabelle                                                     -->
+        <!-- "move-changes-table"       = CSS-Klasse für die Move-Changes-Tabelle                                   -->
+
+            <thead>
+            <!-- "thead"                = Kopfbereich der Tabelle mit den Spaltenüberschriften                      -->
+
+                <tr>
+                <!-- "tr"               = eine Tabellenzeile                                                        -->
+
+                    <th>Move</th>
+                    <th>PP</th>
+                    <th>Power</th>
+                    <th>Accuracy</th>
+                    <th>Notes</th>
+
+                </tr>
+                <!-- "/tr" = beendet die Tabellenkopf-Zeile -->
+
+            </thead>
+            <!-- "/thead" = beendet den Tabellenkopf -->
+
+            <tbody id="move-changes-table-body">
+            <!-- "tbody" = Inhaltsbereich der Tabelle -->
+            <!-- "move-changes-table-body" = ID für spätere API-Befüllung per JavaScript -->
+
+        
+
+            </tbody>
+            <!-- "/tbody" = beendet den Tabelleninhalt -->
+
+        </table>
+        <!-- "/table" = beendet die Move-Changes-Tabelle -->
+
+    </section>
+    <!-- "/section" = beendet den Move-Changes-Block -->
+
+</div>
+<!-- "/div" = beendet den Other-Changes-Container -->
+
+</section>
+<!-- "/section"                     = beendet die Other-Changes-Section                                             -->
+
+
+</main>
+        
+
+
+<script src="script.js"></script>
+<!-- "script"                       = bindet JS in die HTML-Seite ein                                               -->
+<!-- "src"                          = gibt die Quelle / den Pfad zur JS-Datei an                                    -->
+<!-- "script.js"                    = externe JS-Datei, die geladen und ausgeführt wird                             -->
+<!-- "/script"                      = beendet den Script-Bereich                                                    -->
+
+</body>
+<!-- "body"                         = beendet den sichtbaren Seitenbereich                                          -->
+
+</html>
+<!-- "html"                         = schließt das gesamte HTML-Dokument                                            -->
+
+
+
+
+
+
+
+
+

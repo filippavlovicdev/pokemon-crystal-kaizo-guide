@@ -1,0 +1,63 @@
+# ======================================================================================================================
+# 1. Python Virtual Environment
+# ======================================================================================================================
+
+API/.venv/
+# "API/.venv/"          = ignoriert den Ordner ".venv" innerhalb deines API-Ordners
+# ".venv"               = lokale Python-Umgebung, in der installierte Pakete wie FastAPI/Uvicorn liegen
+# "/"                   = zeigt Git: Es handelt sich um einen Ordner, nicht um eine einzelne Datei
+# Grund: Diese Umgebung ist nur für deinen PC gedacht und soll nicht auf GitHub hochgeladen werden
+
+
+
+
+# ======================================================================================================================
+# 2. Python Cache Files
+# ======================================================================================================================
+
+__pycache__/
+# "__pycache__/"        = ignoriert alle Python-Cache-Ordner im gesamten Projekt
+# Python erstellt diese Ordner automatisch, wenn .py-Dateien ausgeführt werden
+# Grund: Diese Dateien sind nicht Teil deines eigentlichen Codes und können jederzeit neu erzeugt werden
+
+*.pyc
+# "*"                   = Platzhalter für einen beliebigen Dateinamen
+# ".pyc"                = kompilierte Python-Cache-Datei
+# "*.pyc"               = ignoriert alle Dateien, die auf ".pyc" enden
+# Grund: Diese Dateien entstehen automatisch durch Python und gehören nicht ins Repository
+
+
+
+
+# ======================================================================================================================
+# 3. SQLite Browser Project Files
+# ======================================================================================================================
+
+*.sqbpro
+# "*.sqbpro"            = ignoriert alle SQLite-Browser-Projektdateien
+# "pokemon_project.sqbpro" ist so eine Datei
+# Grund: Diese Datei speichert lokale Einstellungen vom SQLite-Browser, ist aber nicht nötig,
+#        damit jemand anderes dein Projekt ausführen oder verstehen kann
+
+
+
+
+# ======================================================================================================================
+# 4. Windows System Files
+# ======================================================================================================================
+
+desktop.ini
+# "desktop.ini"         = automatisch erzeugte Windows-Systemdatei
+# Windows nutzt diese Datei für Ordnerdarstellung und Anzeigeeinstellungen
+# Grund: Diese Datei hat nichts mit deinem Projektcode zu tun und soll nicht auf GitHub erscheinen
+
+
+
+
+# ==================================================================================================
+# 5. Internal Project Helper Assets
+# ==================================================================================================
+
+Frontend/Assets/Screenshots Struktur/
+# "Frontend/Assets/Screenshots Struktur/" = ignoriert den Ordner mit internen Struktur-Screenshots
+# Grund: Diese Bilder werden nicht für die eigentliche Website benötigt
