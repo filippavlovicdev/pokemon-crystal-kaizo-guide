@@ -137,6 +137,34 @@ This project was created to practice and connect several important software deve
 * working with Git and GitHub
 * documenting a project for portfolio use
 
+## Screenshots
+
+The following screenshots show some of the main interface components of the project.
+
+### Pokémon Card
+
+The Pokémon card presents important information in a compact and reusable layout. It combines database content with frontend rendering and makes the stored Pokémon data easy to read.
+
+![Pokémon Card](docs/screenshots/pokemon-card.png)
+
+### Trainer Card
+
+The trainer card displays a trainer and the corresponding team, including details such as Pokémon, levels, moves and held items where available. The data is loaded through the API and rendered dynamically with JavaScript.
+
+![Trainer Card](docs/screenshots/trainer-card.png)
+
+### Sidebar Navigation
+
+The sidebar provides access to the different sections of the application. It includes hover effects, scrolling and a collapsible layout to keep the navigation clear even as the project grows.
+
+![Sidebar Navigation](docs/screenshots/sidebar.png)
+
+### TM/HM Change List
+
+The TM/HM change list presents the relevant move changes in a structured and readable format. It demonstrates how larger datasets can be organized and displayed clearly in the frontend.
+
+![TM/HM Change List](docs/screenshots/tmhm-change-list.png)
+
 ## Disclaimer
 
 This is an unofficial fan-made project.
